@@ -1,2 +1,2 @@
-# Overflight-Winter
-Winter themed Overflight plugin for Projectivy Launcher
+# Overflight Plugin Themes
+Various Overflight plugin for Projectivy Launcher
